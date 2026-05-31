@@ -10,10 +10,10 @@ const Navbar = () => {
         <div className='flex justify-between container mx-auto mt-6'>
             <div></div>
             <div></div>
-             <ul className='flex justify-between items-center gap-3 text-gray-700'>
-                <li><Navlink href={"/"}>Home</Navlink></li>
-                <li><Navlink href={"/about-us "}>About</Navlink></li>
-                <li><Navlink href={"/career"}>Career</Navlink></li>
+             <ul className='flex justify-between items-center gap-3 text-gray-700 '>
+                <li className='btn '><Navlink href={"/"}>Home</Navlink></li>
+                <li className='btn '><Navlink href={"/about-us "}>About</Navlink></li>
+                <li className='btn '><Navlink href={"/career"}>Career</Navlink></li>
             </ul>
 
             <div className='flex gap-2 px-20'>

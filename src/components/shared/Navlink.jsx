@@ -10,7 +10,9 @@ const Navlink = ({href, children}) => {
 
 const isActive = href === pathname
     return (
-       <Link href={href} className={`${isActive ? "border-b-2 border-b-gray-500" : ""}`}>
+       <Link href={href} 
+    //    className={`${isActive ? "border-b-2 border-b-gray-500" : ""}`}
+       >
         {children}
        </Link>
     );

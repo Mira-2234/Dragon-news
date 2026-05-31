@@ -64,7 +64,7 @@ const NewsDetailsPage = async({params}) => {
         </h2>
     </div>
 <Link href={`/category/${news.category_id}`}>
-    <button className='btn bg-pink-600 text-white'>See other news for this category <BiArrowToRight/> </button>
+    <button className='btn bg-slate-600 text-white'>See other news for this category <BiArrowToRight/> </button>
 </Link>
   </div>
   </div>
